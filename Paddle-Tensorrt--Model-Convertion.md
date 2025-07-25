@@ -19,7 +19,7 @@ Step :- 3
 
 Step :- 4
 
-Conversion Command from .onnx to .plan
+Conversion Command from .onnx (Opt13 Model only) to .plan
 ```
 polygraphy run opt13\&opt16/facerec_onnx_model_opt13/inference.onnx   --trt   --trt-min-shapes x:[1,3,112,112]   --trt-opt-shapes x:[1,3,112,112]   --trt-max-shapes x:[1,3,112,112]   --save-engine inference.plan
 ```
