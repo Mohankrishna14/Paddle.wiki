@@ -1,0 +1,44 @@
+
+Step :- 1
+Pull the Image to ur System 
+```
+ sudo docker pull deepsightailabs/rpi_image:paddlefr_tensorrt_conversion_0.1
+```
+
+Step :- 2
+Run the container 
+```
+docker run -dit --gpus all --name tensorrt_container2 --network host deepsightailabs/rpi_image:paddlefr_tensorrt_conversion_0.1
+```
+
+Step :- 3
+
+```
+ docker exec -it tensorrt_container2 bash
+```
+
+Step :- 4
+
+Conversion Command from .onnx to .plan
+```
+polygraphy run opt13\&opt16/facerec_onnx_model_opt13/inference.onnx   --trt   --trt-min-shapes x:[1,3,112,112]   --trt-opt-shapes x:[1,3,112,112]   --trt-max-shapes x:[1,3,112,112]   --save-engine inference.plan
+```
+
+Step :- 5
+Validation command for checking model is in correct format or not 
+```
+trtexec --loadEngine=inference.plan --verbose
+```
+
+Step :- 6
+Inferencing Command 
+```
+python tensorrt_triton_inference.py --url localhost:8011   --model_name model1   --image1 images_fr/vipin.jpg   --image2 images_fr/ashwani.jpg
+```
+
+Step :- 7
+Running Tensorrt Container
+
+```
+sudo docker run --rm --shm-size=23g --ulimit memlock=-1 --ulimit stack=67108864 --name triton --rm -p800:8000 -p8001:8001 -p8002:8002 -v /home/dsal/models:/models nvcr.io/nvidia/tritonserver:22.12-py3 tritonserver --model-repository=/models --strict-model-config=false --log-verbose=1
+```
