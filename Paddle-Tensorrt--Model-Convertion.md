@@ -40,5 +40,5 @@ Step :- 7
 Running Tensorrt Container
 
 ```
-sudo docker run --rm --shm-size=23g --ulimit memlock=-1 --ulimit stack=67108864 --name triton --rm -p800:8000 -p8001:8001 -p8002:8002 -v /home/dsal/models:/models nvcr.io/nvidia/tritonserver:22.12-py3 tritonserver --model-repository=/models --strict-model-config=false --log-verbose=1
+sudo docker run --rm --shm-size=23g --ulimit memlock=-1 --ulimit stack=67108864 --name triton2 --rm -p801:8000 -p8011:8001 -p8012:8002 -v /home/dsal/models2:/models nvcr.io/nvidia/tritonserver:22.12-py3 tritonserver --model-repository=/models --strict-model-config=false --log-verbose=1
 ```
