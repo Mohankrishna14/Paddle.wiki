@@ -10,6 +10,10 @@ Run the container
 ```
 docker run -dit --gpus all --name tensorrt_container2 --network host deepsightailabs/rpi_image:paddlefr_tensorrt_conversion_0.1
 ```
+TO rum a new Container
+```
+sudo docker run -dit --gpus all   --name tensorrt_container2   --network host   nvcr.io/nvidia/tensorrt:22.12-py3
+```
 
 Step :- 3
 
@@ -29,12 +33,16 @@ Validation command for checking model is in correct format or not
 ```
 trtexec --loadEngine=inference.plan --verbose
 ```
+<img width="1330" height="146" alt="image" src="https://github.com/user-attachments/assets/d2dcc5f2-93bd-4ada-ad3a-f86115efc2ce" />
+
 
 Step :- 6
 Inferencing Command 
 ```
 python tensorrt_triton_inference.py --url localhost:8011   --model_name model1   --image1 images_fr/vipin.jpg   --image2 images_fr/ashwani.jpg
 ```
+<img width="1578" height="62" alt="image" src="https://github.com/user-attachments/assets/4f601dc6-37bb-4d23-8432-e3b0b2d83006" />
+
 
 Step :- 7
 Running Tensorrt Container
