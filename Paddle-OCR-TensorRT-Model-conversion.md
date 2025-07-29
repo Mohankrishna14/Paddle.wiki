@@ -31,3 +31,8 @@ Conversion of .onnx to .plan for (Det Model)
 ```
 
 ```
+
+Running Triton on host
+```
+sudo docker run --rm --runtime=nvidia --shm-size=23g --ulimit memlock=-1 --ulimit stack=67108864 --name triton3 --gpus=1 --rm -p801:8000 -p8011:8001 -p8012:8002 -v/home/dsal/models3:/models nvcr.io/nvidia/tritonserver:22.12-py3 tritonserver --model-repository=/models --strict-model-config=false --log-verbose=1
+```
