@@ -1,3 +1,8 @@
+Resshape Your .onnx Model for rec
+```
+python3 -m paddle2onnx.optimize --input_model krishna/rec_paddle_ocr_onnx_opt13/inference.onnx  --output_model mohan/paddle_ocr_rec.onnx --input_shape_dict "{'x':[1,3,48,320]}" 
+```
+
 Step:-1
 ```
 sudo docker run -dit --gpus all   --name tensorrt_Ocr_container   --network host   nvcr.io/nvidia/tensorrt:22.12-py3
