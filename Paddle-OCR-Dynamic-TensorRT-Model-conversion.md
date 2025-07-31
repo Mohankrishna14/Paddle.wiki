@@ -1,3 +1,8 @@
+Main Step Convert your Paddle model with OPT 13 version
+```
+paddlex --paddle2onnx --paddle_model_dir inference/ --onnx_model_dir paddle_ocr.onnx --opset_version 13
+```
+
 Step:- 1  For Rec Model 
 
 ```
