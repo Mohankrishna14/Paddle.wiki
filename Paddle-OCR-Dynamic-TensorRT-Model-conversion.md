@@ -107,3 +107,8 @@ if __name__ == '__main__':
 
 ```
 
+Reference repo 
+
+```
+https://github.com/jahongir7174/PaddleOCR-onnx/blob/master/main.py
+```
