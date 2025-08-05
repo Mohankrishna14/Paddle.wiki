@@ -6,7 +6,7 @@ git clone https://github.com/triton-inference-server/server
 
 **step:-2**
 ```
- sudo docker pull nvcr.io/nvidia/tritonserver:22.12-py3-sdk
+ sudo docker pull nvcr.io/nvidia/tritonserver:22.12-py3
 ```
 <img width="794" height="109" alt="image" src="https://github.com/user-attachments/assets/4e4c6b69-26bd-4348-9826-c6518da46c59" />
 
