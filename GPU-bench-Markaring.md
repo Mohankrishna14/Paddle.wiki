@@ -44,3 +44,7 @@ Step:-6
 ```
 perf_analyzer -m model1 -i grpc -u localhost:8001 -b 1 -p 5000 --concurrency 2    
 ```                  
+Step:- 7
+```
+watch -n 1 nvidia-smi
+```
