@@ -20,3 +20,18 @@ Reference repo
 https://github.com/jahongir7174/PaddleOCR-onnx/blob/master/main.py
 ```
 
+Inferencing Command for Rec_model
+
+```
+python rec_host_infer.py --url localhost:8021   --model_name model1   --image_path alpr.png
+```
+<img width="1230" height="59" alt="image" src="https://github.com/user-attachments/assets/8e72c646-ca8a-42b9-bf87-bee28cfac01d" />
+
+
+Inferencing Command for Det_model
+
+```
+python det_host_infer.py --url localhost:8021   --model_name model2   --image_path alpr.png 
+```
+
+<img width="1234" height="109" alt="image" src="https://github.com/user-attachments/assets/2e3b7fea-956e-4083-9aa8-5574d83d690d" />
