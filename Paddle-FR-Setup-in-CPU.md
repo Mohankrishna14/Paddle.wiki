@@ -72,6 +72,8 @@ Step:-7
 
 Link:- https://github.com/Mohankrishna14/WikiCentral/wiki/openvino-outside-the-cluster-%5Boffline-setup%5D
 
+Fr Models :-  https://drive.google.com/drive/folders/1dsaum_0aquugMxskasIYEX2Y41ONhstd?usp=drive_link
+
 Step:-8 Milvus Setup 
 
 ```
