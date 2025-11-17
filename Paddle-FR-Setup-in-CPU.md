@@ -72,6 +72,27 @@ Step:-7
 
 Link:- https://github.com/Mohankrishna14/WikiCentral/wiki/openvino-outside-the-cluster-%5Boffline-setup%5D
 
+Step:-8 Milvus Setup 
+
+```
+cd $HOME
+mkdir milvus
+cd milvus
+wget https://github.com/milvus-io/milvus/releases/download/v2.2.13/milvus-standalone-docker-compose.yml -O docker-compose.yml
+sudo docker compose up -d
+```
+Stop Milvus
+
+```
+cd $HOME
+cd milvus
+sudo docker compose down
+```
+
+Settings.in and env zip file :- 
+
+[fr_files.zip](https://github.com/user-attachments/files/23575769/fr_files.zip)
+
 
 FR env
 
