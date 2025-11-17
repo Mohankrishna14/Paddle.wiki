@@ -66,6 +66,11 @@ Step:-6
 **Change the System IP in ( Settings.ini ) and ( env )**
 
 
+Step:-7 
+
+**Setup the Openvino server in the system host 
+
+Link:- https://github.com/Mohankrishna14/WikiCentral/wiki/openvino-outside-the-cluster-%5Boffline-setup%5D
 
  
 
